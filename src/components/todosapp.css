@@ -1,0 +1,116 @@
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.page {
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(135deg, #153677, #4e085f);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-box {
+  width: 380px;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.main-box h2 {
+  width: 100%;
+  text-align: center;
+  color: #002765;
+  background: #c8a5a5;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.input-area {
+  width: 100%;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-area input {
+  width: 100%;
+  height: 45px;
+  padding: 10px 90px 10px 15px;
+  border-radius: 30px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.input-area button {
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  height: 35px;
+  padding: 0 20px;
+  border-radius: 25px;
+  border: none;
+  background: #232428;
+  color: #fff;
+  cursor: pointer;
+}
+
+
+.done-box {
+  list-style-type: disc;
+  padding-left: 25px;
+  margin-top: 15px;
+}
+
+
+.todo-row {
+  margin-bottom: 10px;
+  color: black;
+}
+
+.todo-row::marker {
+  color: black;
+  font-size: 16px;
+}
+
+.todo-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.todo-content span {
+  flex: 1;
+  color: black;
+}
+
+.done-text {
+  text-decoration: line-through;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+}
+
+.actions button {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  background: #25272b;
+  color: white;
+  font-size: 10px;
+}
